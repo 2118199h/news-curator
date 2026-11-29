@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T21:51:56.297401",
-  "total_articles": 206,
+  "generated_at": "2026-11-30T02:23:40.698681",
+  "total_articles": 207,
   "categories": {
     "custom_1784788717245": {
       "display_name": "SaaS",
@@ -54,6 +54,51 @@
     }
   },
   "articles": [
+    {
+      "id": 5642,
+      "title": "Iran reportedly used Starlink in war with US",
+      "url": "https://www.theverge.com/science/1045688/iran-starlink-war",
+      "source": "The Verge",
+      "category": "us_companies",
+      "published_at": "2026-11-30T01:07:29",
+      "fetched_at": "2026-11-30T02:23:40.529977",
+      "description": "According to The Washington Post, Iran used Starlink satellites to aid in strikes on American military bases across the Middle East during the early days of the war with the US. The incident reportedly \"enraged\" CEO Elon Musk, and SpaceX imposed strict identity-verification requirements to try to rein in abuse of the Starlink system. Those [&#8230;]",
+      "relevance_score": 3,
+      "summary": null,
+      "keywords": null,
+      "is_filtered_out": 0,
+      "filter_reason": null
+    },
+    {
+      "id": 5643,
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "source": "TechCrunch",
+      "category": "us_tech",
+      "published_at": "2026-11-30T00:36:00",
+      "fetched_at": "2026-11-30T02:23:40.530271",
+      "description": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "relevance_score": 3,
+      "summary": null,
+      "keywords": null,
+      "is_filtered_out": 0,
+      "filter_reason": null
+    },
+    {
+      "id": 5644,
+      "title": "The AO3 outage that threw the fanfic world into chaos",
+      "url": "https://www.theverge.com/column/1042107/ao3-outage-fanfic",
+      "source": "The Verge",
+      "category": "us_tech",
+      "published_at": "2026-11-29T22:00:00",
+      "fetched_at": "2026-11-30T02:23:40.530367",
+      "description": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on internet culture, follow Stevie Bonifield. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here. How it started Everything seems to be breaking lately - Microsoft Outlook, iCloud, the nation's [&#8230;]",
+      "relevance_score": 3,
+      "summary": null,
+      "keywords": null,
+      "is_filtered_out": 0,
+      "filter_reason": null
+    },
     {
       "id": 5632,
       "title": "楽天モバイル販売ランキング：「iPhone 17e」が1カ月で首位に返り咲き、7位以下は4機種が入れ替わる【2026年10月】",
@@ -2748,36 +2793,6 @@
       "published_at": "2026-11-23T02:06:00",
       "fetched_at": "2026-11-23T11:12:55.187874",
       "description": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
-      "relevance_score": 3,
-      "summary": null,
-      "keywords": null,
-      "is_filtered_out": 0,
-      "filter_reason": null
-    },
-    {
-      "id": 5436,
-      "title": "Protesters storm Meta offices in India",
-      "url": "https://www.theverge.com/tech/1039732/protesters-storm-meta-offices-in-india",
-      "source": "The Verge",
-      "category": "us_tech",
-      "published_at": "2026-11-23T00:15:07",
-      "fetched_at": "2026-11-23T01:51:06.522729",
-      "description": "Members of the opposition Congress party protested outside Meta's offices in Delhi on Friday and appear to have entered the building in a video shared by CNN. Members of the party's youth wing are demanding the company restore accounts of party leaders and warned of more protests to come. The Congress party has criticized Meta [&#8230;]",
-      "relevance_score": 3,
-      "summary": null,
-      "keywords": null,
-      "is_filtered_out": 0,
-      "filter_reason": null
-    },
-    {
-      "id": 5437,
-      "title": "Your questions about Apple HomeView’s audio, answered",
-      "url": "https://www.theverge.com/tech/1038713/apple-homeview-audio-smart-speaker-spotify-airplay",
-      "source": "The Verge",
-      "category": "us_tech",
-      "published_at": "2026-11-22T22:00:00",
-      "fetched_at": "2026-11-23T01:51:06.522922",
-      "description": "After I published my review of the HomeView, Apple's first smart display, y'all still had a ton of questions about how it works as a smart speaker. So, I spent a bunch more time testing its audio capabilities and support for third-party music apps - and found a few more frustrations along the way. Here [&#8230;]",
       "relevance_score": 3,
       "summary": null,
       "keywords": null,
