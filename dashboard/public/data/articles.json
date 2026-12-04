@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T13:55:57.465155",
-  "total_articles": 286,
+  "generated_at": "2026-12-04T19:55:12.598295",
+  "total_articles": 289,
   "categories": {
     "custom_1784788717245": {
       "display_name": "SaaS",
@@ -54,6 +54,51 @@
     }
   },
   "articles": [
+    {
+      "id": 5896,
+      "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+      "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+      "source": "CNBC Technology",
+      "category": "us_companies",
+      "published_at": "2026-12-04T19:35:14",
+      "fetched_at": "2026-12-04T19:55:12.472798",
+      "description": "ChatGPT-maker OpenAI is falling behind internal revenue targets for its fourth quarter, according to the WSJ, which could weigh on a potential 2027 IPO.",
+      "relevance_score": 3,
+      "summary": null,
+      "keywords": null,
+      "is_filtered_out": 0,
+      "filter_reason": null
+    },
+    {
+      "id": 5895,
+      "title": "『米国会社四季報』編集長が解説､巨額IPOのアンソロピックとスペースXの決算から見えるAI相場を動かすカネの流れ | ビジネス | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/966597?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "source": "東洋経済オンライン",
+      "category": "ma",
+      "published_at": "2026-12-04T17:01:00",
+      "fetched_at": "2026-12-04T19:55:12.472779",
+      "description": "ロケット開発のスペースXとAI開発のアンソロピックは､互いに巨大な顧客･供給者関係にあり､その莫大な計算資源の取引がナスダックを賑わせています。急成長を映す両社の決算から､AI時代のマネーの流れを解…",
+      "relevance_score": 3,
+      "summary": null,
+      "keywords": null,
+      "is_filtered_out": 0,
+      "filter_reason": null
+    },
+    {
+      "id": 5894,
+      "title": "Apple Payで一部の「dカード」利用できない障害、12月4日",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2162067.html",
+      "source": "ケータイWatch",
+      "category": "telecom",
+      "published_at": "2026-12-04T15:51:18",
+      "fetched_at": "2026-12-04T19:55:12.472603",
+      "description": "NTTドコモ・フィナンシャルグループは4日、クレジットカード「dカード」で、一部カードでApple Payの利用ができない障害が発生していると発表した。",
+      "relevance_score": 3,
+      "summary": null,
+      "keywords": null,
+      "is_filtered_out": 0,
+      "filter_reason": null
+    },
     {
       "id": 5862,
       "title": "富士通が「フルスクラッチ国産モデル」を開発　性能は「Gemma 4 26B A4Bと同等以上」",
