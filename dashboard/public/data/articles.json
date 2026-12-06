@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T11:57:40.362965",
-  "total_articles": 301,
+  "generated_at": "2026-12-06T21:49:19.108835",
+  "total_articles": 303,
   "categories": {
     "custom_1784788717245": {
       "display_name": "SaaS",
@@ -54,6 +54,36 @@
     }
   },
   "articles": [
+    {
+      "id": 5939,
+      "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+      "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
+      "source": "CNBC Technology",
+      "category": "us_companies",
+      "published_at": "2026-12-06T19:24:14",
+      "fetched_at": "2026-12-06T21:49:18.960856",
+      "description": "They said their researchers separately found weaknesses in some of the cryptography that protects the internet while testing unreleased AI models.",
+      "relevance_score": 3,
+      "summary": null,
+      "keywords": null,
+      "is_filtered_out": 0,
+      "filter_reason": null
+    },
+    {
+      "id": 5938,
+      "title": "日銀 1.5%程度に今月利上げへ",
+      "url": "https://news.yahoo.co.jp/pickup/6605253?source=rss",
+      "source": "Yahoo!ニュース ビジネス",
+      "category": "market",
+      "published_at": "2026-12-06T16:08:57",
+      "fetched_at": "2026-12-06T21:49:18.960623",
+      "description": "",
+      "relevance_score": 3,
+      "summary": null,
+      "keywords": null,
+      "is_filtered_out": 0,
+      "filter_reason": null
+    },
     {
       "id": 5934,
       "title": "AnthropicとOpenAIが共同声明　AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
