@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T18:48:55.638988",
-  "total_articles": 293,
+  "generated_at": "2026-12-19T23:51:08.709687",
+  "total_articles": 294,
   "categories": {
     "custom_1784788717245": {
       "display_name": "SaaS",
@@ -54,6 +54,21 @@
     }
   },
   "articles": [
+    {
+      "id": 6491,
+      "title": "利上げ決定 住宅購入者「想定外」",
+      "url": "https://news.yahoo.co.jp/pickup/6606851?source=rss",
+      "source": "Yahoo!ニュース ビジネス",
+      "category": "market",
+      "published_at": "2026-12-19T19:41:59",
+      "fetched_at": "2026-12-19T23:51:08.540770",
+      "description": "",
+      "relevance_score": 3,
+      "summary": null,
+      "keywords": null,
+      "is_filtered_out": 0,
+      "filter_reason": null
+    },
     {
       "id": 6489,
       "title": "OpenAI、「GPT-Live-1.2」発表　見る、聞く、話すを同時に処理　「dot」との音声通話にも採用",
