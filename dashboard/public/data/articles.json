@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T19:54:36.355256",
-  "total_articles": 168,
+  "generated_at": "2026-12-28T00:49:53.521473",
+  "total_articles": 170,
   "categories": {
     "custom_1784788717245": {
       "display_name": "SaaS",
@@ -54,6 +54,51 @@
     }
   },
   "articles": [
+    {
+      "id": 6666,
+      "title": "[石川温の「スマホ業界 Watch」]携帯各社から「四面楚歌」のNTT東西、自動運転EVバス参入にKDDIらが猛反発する背景とグループ内の構図",
+      "url": "https://k-tai.watch.impress.co.jp/docs/column/ishikawa/2167998.html",
+      "source": "ケータイWatch",
+      "category": "telecom",
+      "published_at": "2026-12-28T00:00:00",
+      "fetched_at": "2026-12-28T00:49:53.412014",
+      "description": "NTT東日本と西日本が総務省の有識者会議で「四面楚歌」となっている。両社の提案に対して、KDDIやソフトバンク、楽天モバイルなどから猛反発を食らっているのだ。",
+      "relevance_score": 3,
+      "summary": null,
+      "keywords": null,
+      "is_filtered_out": 0,
+      "filter_reason": null
+    },
+    {
+      "id": 6667,
+      "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch",
+      "category": "us_tech",
+      "published_at": "2026-12-28T00:00:00",
+      "fetched_at": "2026-12-28T00:49:53.412225",
+      "description": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "relevance_score": 3,
+      "summary": null,
+      "keywords": null,
+      "is_filtered_out": 0,
+      "filter_reason": null
+    },
+    {
+      "id": 6668,
+      "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
+      "url": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
+      "source": "CNBC Technology",
+      "category": "us_market",
+      "published_at": "2026-12-27T23:17:41",
+      "fetched_at": "2026-12-28T00:49:53.412276",
+      "description": "Wall Street hopes Santa delivers a year-end rally as we continue to look for opportunities outside of tech.",
+      "relevance_score": 3,
+      "summary": null,
+      "keywords": null,
+      "is_filtered_out": 0,
+      "filter_reason": null
+    },
     {
       "id": 6664,
       "title": "【どうなる半導体業界】2027年も爆発的な成長が続く？／大注目の「後工程」とは？ イビデン、レゾナックなど日本勢にも勝機／市場を揺さぶる3つの“リスク”／「国策」ラピダスの量産は始まる？ | ビジネス | 東洋経済オンライン",
@@ -2268,21 +2313,6 @@
       "published_at": "2026-12-21T04:30:58",
       "fetched_at": "2026-12-21T09:54:31.452538",
       "description": "Anthropic has also been closely associated with the AI safety movement since its founding.",
-      "relevance_score": 3,
-      "summary": null,
-      "keywords": null,
-      "is_filtered_out": 0,
-      "filter_reason": null
-    },
-    {
-      "id": 6498,
-      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-      "source": "The Verge",
-      "category": "us_companies",
-      "published_at": "2026-12-20T20:59:15",
-      "fetched_at": "2026-12-21T00:00:37.982880",
-      "description": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually [&#8230;]",
       "relevance_score": 3,
       "summary": null,
       "keywords": null,
