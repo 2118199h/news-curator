@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T01:46:33.150933",
-  "total_articles": 154,
+  "generated_at": "2026-12-31T11:08:14.279893",
+  "total_articles": 158,
   "categories": {
     "custom_1784788717245": {
       "display_name": "SaaS",
@@ -54,6 +54,51 @@
     }
   },
   "articles": [
+    {
+      "id": 6750,
+      "title": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
+      "url": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html",
+      "source": "CNBC Technology",
+      "category": "custom_1784790382310",
+      "published_at": "2026-12-31T09:24:13",
+      "fetched_at": "2026-12-31T11:08:14.117310",
+      "description": "Bain Capital, Blackstone and Japanese financial behemoth MUFG invested in Indian shadow lenders earlier this year to get a slice of the growing demand for gold loans.",
+      "relevance_score": 3,
+      "summary": null,
+      "keywords": null,
+      "is_filtered_out": 0,
+      "filter_reason": null
+    },
+    {
+      "id": 6751,
+      "title": "生成AIの「モデル」「ハーネス」「アプリ」どう違う？　知れば納得、AIシステムの仕組み",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/31/news004.html",
+      "source": "ITmedia AI+",
+      "category": "ai_cloud",
+      "published_at": "2026-12-31T08:00:00",
+      "fetched_at": "2026-12-31T11:08:14.117566",
+      "description": "一口に「生成AI」と言っても、その内側には「モデル」「ハーネス」「アプリ」という3つのレイヤーに分かれています。それぞれどのような役割なのでしょうか。",
+      "relevance_score": 3,
+      "summary": null,
+      "keywords": null,
+      "is_filtered_out": 0,
+      "filter_reason": null
+    },
+    {
+      "id": 6752,
+      "title": "生成AIはなぜ「人間みたい」に文章を書けるの？　AI時代の“超基礎“を教えます",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/31/news003.html",
+      "source": "ITmedia AI+",
+      "category": "ai_cloud",
+      "published_at": "2026-12-31T08:00:00",
+      "fetched_at": "2026-12-31T11:08:14.117615",
+      "description": "「ChatGPT」の登場によって一気に普及した生成AI。その発展の裏には、技術的な成果が多数隠れている。なぜ“人間のように”テキストを出力できるのか。その秘密を解説します。",
+      "relevance_score": 3,
+      "summary": null,
+      "keywords": null,
+      "is_filtered_out": 0,
+      "filter_reason": null
+    },
     {
       "id": 6747,
       "title": "How to get the AI pop-ups in your Google Docs to go away",
@@ -1848,6 +1893,21 @@
       "published_at": "2026-12-24T01:43:29",
       "fetched_at": "2026-12-24T11:14:13.789579",
       "description": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "relevance_score": 3,
+      "summary": null,
+      "keywords": null,
+      "is_filtered_out": 0,
+      "filter_reason": null
+    },
+    {
+      "id": 6753,
+      "title": "オープンAI 開発一時中断 AIみずからサイバー攻撃実行のおそれ",
+      "url": "http://www3.nhk.or.jp/news/html/20260808/k10015200151000.html",
+      "source": "NHK 経済ニュース",
+      "category": "companies",
+      "published_at": "2026-08-08T15:10:11",
+      "fetched_at": "2026-12-31T11:08:14.117636",
+      "description": "生成AIの「ChatGPT」の開発を手がけるアメリカのオープンAIは、AIモデル「アストラ」の開発の一時中断を7日、発表しました。理由について、AIの能力が大幅に向上し、みずからの判断で重大なサイバー攻撃を実行するおそれが排除できないとしています。",
       "relevance_score": 3,
       "summary": null,
       "keywords": null,
