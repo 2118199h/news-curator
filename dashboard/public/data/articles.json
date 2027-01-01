@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T21:03:26.507046",
-  "total_articles": 158,
+  "generated_at": "2027-01-02T02:03:04.686265",
+  "total_articles": 162,
   "categories": {
     "custom_1784788717245": {
       "display_name": "SaaS",
@@ -54,6 +54,66 @@
     }
   },
   "articles": [
+    {
+      "id": 6771,
+      "title": "SPACs are back, and robot makers are lining up to use them",
+      "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+      "source": "TechCrunch",
+      "category": "us_tech",
+      "published_at": "2027-01-02T02:00:00",
+      "fetched_at": "2027-01-02T02:03:04.517860",
+      "description": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+      "relevance_score": 3,
+      "summary": null,
+      "keywords": null,
+      "is_filtered_out": 0,
+      "filter_reason": null
+    },
+    {
+      "id": 6770,
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source": "The Verge",
+      "category": "us_companies",
+      "published_at": "2027-01-02T01:56:47",
+      "fetched_at": "2027-01-02T02:03:04.517830",
+      "description": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it [&#8230;]",
+      "relevance_score": 3,
+      "summary": null,
+      "keywords": null,
+      "is_filtered_out": 0,
+      "filter_reason": null
+    },
+    {
+      "id": 6769,
+      "title": "ドコモ、「第103回箱根駅伝」で通信対策強化　5G設備を増強、d払いでの応援施策も",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2168063.html",
+      "source": "ケータイWatch",
+      "category": "telecom",
+      "published_at": "2027-01-02T00:00:00",
+      "fetched_at": "2027-01-02T02:03:04.517562",
+      "description": "NTTドコモは、2027年1月2日・3日に開催される「第103回箱根駅伝」において、沿道で観戦する利用者や大会関係者の快適な通信環境を確保するため、通信ネットワークの対策を強化する。",
+      "relevance_score": 3,
+      "summary": null,
+      "keywords": null,
+      "is_filtered_out": 0,
+      "filter_reason": null
+    },
+    {
+      "id": 6772,
+      "title": "Meet the new tech laws of 2027",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "source": "The Verge",
+      "category": "us_tech",
+      "published_at": "2027-01-01T22:00:00",
+      "fetched_at": "2027-01-02T02:03:04.517906",
+      "description": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI [&#8230;]",
+      "relevance_score": 3,
+      "summary": null,
+      "keywords": null,
+      "is_filtered_out": 0,
+      "filter_reason": null
+    },
     {
       "id": 6768,
       "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
