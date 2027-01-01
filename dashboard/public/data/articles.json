@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T11:25:34.032581",
-  "total_articles": 157,
+  "generated_at": "2027-01-01T21:03:26.507046",
+  "total_articles": 158,
   "categories": {
     "custom_1784788717245": {
       "display_name": "SaaS",
@@ -54,6 +54,21 @@
     }
   },
   "articles": [
+    {
+      "id": 6768,
+      "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+      "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "source": "CNBC Technology",
+      "category": "us_companies",
+      "published_at": "2027-01-01T20:00:01",
+      "fetched_at": "2027-01-01T21:03:26.390750",
+      "description": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
+      "relevance_score": 3,
+      "summary": null,
+      "keywords": null,
+      "is_filtered_out": 0,
+      "filter_reason": null
+    },
     {
       "id": 6767,
       "title": "The government squeezes in one more startup stake before 2027",
