@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-02T02:03:04.686265",
-  "total_articles": 162,
+  "generated_at": "2027-01-02T11:24:41.735550",
+  "total_articles": 165,
   "categories": {
     "custom_1784788717245": {
       "display_name": "SaaS",
@@ -54,6 +54,51 @@
     }
   },
   "articles": [
+    {
+      "id": 6774,
+      "title": "《2027トレンド予想》｢ちゃん系｣｢汁なし麺の定着｣｢M＆A｣の次に来る波は？　ラーメンライターが大胆予想する\"5つの激変\" | ライフ | 東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/967875?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "source": "東洋経済オンライン",
+      "category": "ma",
+      "published_at": "2027-01-02T07:30:00",
+      "fetched_at": "2027-01-02T11:24:41.587806",
+      "description": "ラーメン業界は2027年､ノスタルジック系の多様化や汁なし麺の進化､駅ナカ進出､麻辣湯の台頭､M&amp;A後のブランド戦略など､味と経営の両面で激動が予想されます。進化を遂げるラーメンの最前線で､どんな新…",
+      "relevance_score": 3,
+      "summary": null,
+      "keywords": null,
+      "is_filtered_out": 0,
+      "filter_reason": null
+    },
+    {
+      "id": 6773,
+      "title": "2027年を“AI実装元年”にできるか否かの分かれ道とは",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2701/02/news005.html",
+      "source": "ITmedia AI+",
+      "category": "ai_cloud",
+      "published_at": "2027-01-02T05:00:00",
+      "fetched_at": "2027-01-02T11:24:41.587592",
+      "description": "生成AIやAIエージェントが急速に浸透する一方、実務上のさまざまな課題が噴出した2026年。テクノロジーに対する期待と懸念が交錯する中、2027年は何を目指すべきなのでしょうか。",
+      "relevance_score": 3,
+      "summary": null,
+      "keywords": null,
+      "is_filtered_out": 0,
+      "filter_reason": null
+    },
+    {
+      "id": 6775,
+      "title": "Google raises Pixel 11 prices by up to $350",
+      "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "source": "The Verge",
+      "category": "us_tech",
+      "published_at": "2027-01-02T03:03:32",
+      "fetched_at": "2027-01-02T11:24:41.587829",
+      "description": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256GB of storage has jumped from $1,099 [&#8230;]",
+      "relevance_score": 3,
+      "summary": null,
+      "keywords": null,
+      "is_filtered_out": 0,
+      "filter_reason": null
+    },
     {
       "id": 6771,
       "title": "SPACs are back, and robot makers are lining up to use them",
