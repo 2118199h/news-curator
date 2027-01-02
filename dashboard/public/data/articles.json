@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-02T20:01:10.390690",
-  "total_articles": 126,
+  "generated_at": "2027-01-03T00:57:35.829053",
+  "total_articles": 125,
   "categories": {
     "custom_1784788717245": {
       "display_name": "SaaS",
@@ -54,6 +54,21 @@
     }
   },
   "articles": [
+    {
+      "id": 6776,
+      "title": "Tesla reports deliveries of 511,000 for fourth quarter and 1.84 million for 2026",
+      "url": "https://www.cnbc.com/2027/01/02/tesla-tsla-q4-2026-vehicle-deliveries.html",
+      "source": "CNBC Technology",
+      "category": "us_companies",
+      "published_at": "2027-01-02T23:44:45",
+      "fetched_at": "2027-01-03T00:57:35.686341",
+      "description": "Tesla's stock is coming off its first annual drop since 2022 as EV competition continues to intensify, particularly in China.",
+      "relevance_score": 3,
+      "summary": null,
+      "keywords": null,
+      "is_filtered_out": 0,
+      "filter_reason": null
+    },
     {
       "id": 6774,
       "title": "《2027トレンド予想》｢ちゃん系｣｢汁なし麺の定着｣｢M＆A｣の次に来る波は？　ラーメンライターが大胆予想する\"5つの激変\" | ライフ | 東洋経済オンライン",
@@ -1578,36 +1593,6 @@
       "published_at": "2026-12-27T01:00:00",
       "fetched_at": "2026-12-27T10:10:30.876236",
       "description": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
-      "relevance_score": 3,
-      "summary": null,
-      "keywords": null,
-      "is_filtered_out": 0,
-      "filter_reason": null
-    },
-    {
-      "id": 6651,
-      "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
-      "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
-      "source": "TechCrunch",
-      "category": "us_tech",
-      "published_at": "2026-12-27T00:00:00",
-      "fetched_at": "2026-12-27T00:29:16.631391",
-      "description": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
-      "relevance_score": 3,
-      "summary": null,
-      "keywords": null,
-      "is_filtered_out": 0,
-      "filter_reason": null
-    },
-    {
-      "id": 6650,
-      "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
-      "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
-      "source": "The Verge",
-      "category": "us_companies",
-      "published_at": "2026-12-26T21:00:00",
-      "fetched_at": "2026-12-27T00:29:16.631099",
-      "description": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027 Mercedes-Benz GLC [&#8230;]",
       "relevance_score": 3,
       "summary": null,
       "keywords": null,
